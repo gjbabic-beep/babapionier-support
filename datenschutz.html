@@ -24,7 +24,7 @@
     <div class="container">
         <h1>Datenschutzrichtlinie</h1>
         <p class="subtitle">BABAPionier AI</p>
-        <p class="date">Letzte Aktualisierung: 10. April 2026</p>
+        <p class="date">Letzte Aktualisierung: 16. Oktober 2026 (gilt ab Version 3.3.4)</p>
 
         <div class="card">
             <h2>1. Verantwortlicher</h2>
@@ -34,12 +34,12 @@
         <div class="card">
             <h2>2. Datenerfassung</h2>
             <p>BABAPionier AI erfasst <strong>keine persoenlichen Daten</strong>. Die App funktioniert vollstaendig lokal auf deinem Geraet. Es werden keine Nutzerdaten an Server des Anbieters, Drittanbieter oder Analysedienste uebermittelt.</p>
-            <p>Drei technisch bedingte Ausnahmen: (1)&nbsp;Nutzt du die optionale <strong>Spracheingabe</strong>, kann Apples Spracherkennung die Verarbeitung je nach Sprache und Geraet auf Apple-Servern durchfuehren (es gilt die Datenschutzrichtlinie von Apple). (2)&nbsp;Beim ersten Start laedt die App einmalig das <strong>KI-Modell</strong> von einem Content-Server herunter — dabei werden keine Nutzerdaten uebermittelt. (3)&nbsp;<strong>Kaeufe</strong> verarbeitet Apple ueber den App Store (siehe Ziffer 5).</p>
+            <p>Technisch bedingte Ausnahmen: (1)&nbsp;Nutzt du die optionale <strong>Spracheingabe</strong>, kann Apples Spracherkennung die Verarbeitung je nach Sprache und Geraet auf Apple-Servern durchfuehren (es gilt die Datenschutzrichtlinie von Apple). (2)&nbsp;Beim ersten Start laedt die App einmalig das <strong>KI-Modell</strong> (rund 2,3 GB) von GitHub herunter; ausserdem ruft sie beim Start und hoechstens alle 6 Stunden eine Status-/Wartungsmeldung von GitHub sowie hoechstens alle 12 Stunden die aktuelle Versionsnummer vom App Store ab — rein technische Abrufe ohne persoenliche Daten (uebertragen wird nur deine IP-Adresse). (3)&nbsp;<strong>Kaeufe</strong> verarbeitet Apple ueber den App Store (siehe Ziffer 5). (4)&nbsp;Die <strong>optionale Online-Recherche</strong> (standardmaessig ausgeschaltet) sendet einzelne Suchangaben an oeffentliche Dienste (siehe Ziffer 6).</p>
         </div>
 
         <div class="card">
             <h2>3. Lokale Datenverarbeitung</h2>
-            <p>Alle Funktionen der App — Chat, Dokumenten-Scanner, OCR, QR-Scanner, Notizbuch, Rechner und Aufgaben — verarbeiten Daten ausschliesslich auf deinem Geraet. Folgende Daten werden lokal gespeichert:</p>
+            <p>Alle Funktionen der App — KI-Chat, Dienste, Vorlagen, Uebersetzer, Dokumenten-Scanner, OCR, Audio &amp; Transkript, PDF-, Tabellen- und Praesentations-Werkzeuge, QR-Scanner, Notizbuch und Rechner — verarbeiten Daten ausschliesslich auf deinem Geraet. Das KI-Sprachmodell rechnet lokal; es gibt keinen Cloud-KI-Dienst, an den deine Chats geschickt werden. Folgende Daten werden lokal gespeichert:</p>
             <ul>
                 <li>Chat-Verlauf (auf dem Geraet)</li>
                 <li>Gescannte Dokumente und Texte (auf dem Geraet)</li>
@@ -66,8 +66,18 @@
         </div>
 
         <div class="card">
-            <h2>6. Drittanbieter-Dienste</h2>
-            <p>BABAPionier AI verwendet <strong>keine</strong> Drittanbieter-Dienste wie Analytics, Tracking, Werbung oder Cloud-Speicher. Es gibt keine SDKs von Drittanbietern in der App.</p>
+            <h2>6. Drittanbieter-Dienste und optionale Online-Recherche</h2>
+            <p>BABAPionier AI verwendet <strong>keine</strong> Analyse-, Tracking- oder Werbedienste und keinen Cloud-Speicher. Es gibt keine SDKs von Drittanbietern in der App.</p>
+            <p>Die <strong>Online-Recherche</strong> ist eine optionale Funktion fuer den KI-Chat, die Dienste (Fach-Chats) und den Sprachassistenten. Sie ist <strong>standardmaessig ausgeschaltet</strong>; vor dem Einschalten zeigt die App einen Einwilligungsdialog, und du kannst sie in den Einstellungen jederzeit wieder ausschalten. Vorlagen und Uebersetzer nutzen sie nicht. Ist sie eingeschaltet, fragt die App bei Bedarf folgende oeffentliche Dienste ab und zeigt die verwendeten Quellen mit Link unter der Antwort:</p>
+            <ul>
+                <li><strong>Fedlex</strong> (Schweizerische Bundeskanzlei, fedlex.data.admin.ch): Bundesrecht in geltender Fassung — gesendet wird nur die Nummer des Gesetzes (SR-Nummer) und die Sprache.</li>
+                <li><strong>UID-Register</strong> (Bundesamt fuer Statistik, uid-wse.admin.ch): Firmen-Check — gesendet wird nur die UID-Nummer oder der Firmenname, den du ausdruecklich pruefen laesst.</li>
+                <li><strong>BAZG</strong> (Bundesamt fuer Zoll und Grenzsicherheit, backend-rates.bazg.admin.ch): amtliche Tageskurse — gesendet wird nur das Datum.</li>
+                <li><strong>OpenHolidays API</strong> (openholidaysapi.org): kantonale Feiertage — gesendet werden nur Kanton und Zeitraum.</li>
+                <li><strong>Wikipedia</strong> (Wikimedia Foundation, USA, &lt;sprache&gt;.wikipedia.org): Allgemeinwissen — gesendet wird nur ein kurzer Suchbegriff aus deiner Frage, nie die ganze Frage; <strong>nichts</strong>, wenn die Frage eine AHV-Nummer, IBAN, E-Mail-Adresse, Telefonnummer oder ein Geburtsdatum enthaelt oder ein langer eingefuegter Text ist.</li>
+                <li><strong>Open-Meteo</strong> (open-meteo.com): Wetter und Ortszeit im Sprachassistenten — gesendet wird nur der genannte Ortsname, nicht dein Geraetestandort.</li>
+            </ul>
+            <p>Dein Chatverlauf, deine Dokumente und deine Notizen werden <strong>nie</strong> gesendet. Technisch bedingt sehen diese Dienste deine IP-Adresse. Abgerufene Gesetzestexte haelt die App nur im Arbeitsspeicher; Suchangaben werden nicht auf dem Geraet zwischengespeichert. Die Empfaenger Wikimedia und GitHub (Modell-Download, Statusmeldung) sitzen in den USA; Fedlex, UID-Register und BAZG sind Stellen des Bundes.</p>
         </div>
 
         <div class="card">
